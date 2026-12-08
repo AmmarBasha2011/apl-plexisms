@@ -1,0 +1,20 @@
+{
+  "name": "plexisms",
+  "package": "plexisms",
+  "version": "1.0.0",
+  "title": "مكتبة plexisms — مكتبة plexisms للغة APL للغة APL",
+  "description": "مكتبة plexisms للغة APL. كلمات عربية للغة APL تلف حزمة plexisms.",
+  "entry": "plexisms_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "plexisms"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "plexisms"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-plexisms"
+}
